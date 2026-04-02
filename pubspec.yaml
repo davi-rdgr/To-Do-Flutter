@@ -1,0 +1,30 @@
+name: flutter_to_do
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.20.2
+  uuid: ^4.5.3
+  percent_indicator: ^4.2.5
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  assets:
+    - images/notask.png
+  uses-material-design: true

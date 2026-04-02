@@ -1,0 +1,178 @@
+import '../models/tasks.dart';
+import '../enum/tasksEnum.dart';
+
+List<Tasks> mockTasks = [
+  // TODO
+  Tasks(
+    id: '1',
+    title: 'Estudar Flutter',
+    message: 'Aprender TabBar e Theme',
+    date: DateTime.now(),
+    status: Status.todo,
+  ),
+  Tasks(
+    id: '2',
+    title: 'Planejar semana',
+    message: 'Organizar tarefas no app',
+    date: DateTime.now(),
+    status: Status.todo,
+  ),
+  Tasks(
+    id: '3',
+    title: 'Revisar código',
+    message: 'Melhorar organização do projeto',
+    date: DateTime.now(),
+    status: Status.todo,
+  ),
+  Tasks(
+    id: '4',
+    title: 'Estudar Provider',
+    message: 'Aprender gerenciamento de estado',
+    date: DateTime.now(),
+    status: Status.todo,
+  ),
+  Tasks(
+    id: '5',
+    title: 'Treinar inglês',
+    message: 'Assistir aula da escola',
+    date: DateTime.now(),
+    status: Status.todo,
+  ),
+  Tasks(
+    id: '6',
+    title: 'Atualizar portfólio',
+    message: 'Adicionar projeto Flutter',
+    date: DateTime.now(),
+    status: Status.todo,
+  ),
+  Tasks(
+    id: '7',
+    title: 'Ler documentação',
+    message: 'Material Design 3',
+    date: DateTime.now(),
+    status: Status.todo,
+  ),
+  Tasks(
+    id: '8',
+    title: 'Criar layout',
+    message: 'Wireframe do app de tarefas',
+    date: DateTime.now(),
+    status: Status.todo,
+  ),
+
+  // DOING
+  Tasks(
+    id: '9',
+    title: 'Projeto da faculdade',
+    message: 'Backend em Java',
+    date: DateTime.now(),
+    status: Status.doing,
+  ),
+  Tasks(
+    id: '10',
+    title: 'Criar tela de Tasks',
+    message: 'Implementar TabBar',
+    date: DateTime.now(),
+    status: Status.doing,
+  ),
+  Tasks(
+    id: '11',
+    title: 'Implementar Theme',
+    message: 'Criar AppTheme',
+    date: DateTime.now(),
+    status: Status.doing,
+  ),
+  Tasks(
+    id: '12',
+    title: 'Refatorar código',
+    message: 'Separar widgets',
+    date: DateTime.now(),
+    status: Status.doing,
+  ),
+  Tasks(
+    id: '13',
+    title: 'Testar layout',
+    message: 'Verificar responsividade',
+    date: DateTime.now(),
+    status: Status.doing,
+  ),
+  Tasks(
+    id: '14',
+    title: 'Criar cards',
+    message: 'UI das tarefas',
+    date: DateTime.now(),
+    status: Status.doing,
+  ),
+  Tasks(
+    id: '15',
+    title: 'Implementar lista',
+    message: 'ListView das tasks',
+    date: DateTime.now(),
+    status: Status.doing,
+  ),
+  Tasks(
+    id: '16',
+    title: 'Melhorar UX',
+    message: 'Adicionar animações',
+    date: DateTime.now(),
+    status: Status.doing,
+  ),
+
+  // DONE
+  Tasks(
+    id: '17',
+    title: 'Configurar projeto',
+    message: 'Criar estrutura inicial',
+    date: DateTime.now(),
+    status: Status.done,
+  ),
+  Tasks(
+    id: '18',
+    title: 'Instalar Flutter',
+    message: 'Ambiente configurado',
+    date: DateTime.now(),
+    status: Status.done,
+  ),
+  Tasks(
+    id: '19',
+    title: 'Criar model Task',
+    message: 'Classe e enum status',
+    date: DateTime.now(),
+    status: Status.done,
+  ),
+  Tasks(
+    id: '20',
+    title: 'Mock de dados',
+    message: 'Lista inicial de tarefas',
+    date: DateTime.now(),
+    status: Status.done,
+  ),
+  Tasks(
+    id: '21',
+    title: 'Criar TabBar',
+    message: 'Separar ToDo / Doing / Done',
+    date: DateTime.now(),
+    status: Status.done,
+  ),
+  Tasks(
+    id: '22',
+    title: 'Organizar pastas',
+    message: 'models, data, widgets',
+    date: DateTime.now(),
+    status: Status.done,
+  ),
+  Tasks(
+    id: '23',
+    title: 'Testar app',
+    message: 'Rodar no emulador',
+    date: DateTime.now(),
+    status: Status.done,
+  ),
+  Tasks(
+    id: '24',
+    title: 'Primeiro commit',
+    message: 'Subir projeto no Git',
+    date: DateTime.now(),
+    status: Status.done,
+  ),
+];
